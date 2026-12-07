@@ -1,0 +1,12 @@
+{
+  "all_strictly_pm_n": true,
+  "certificate_id": "C09",
+  "minus_n_count": 1158800,
+  "n_range": [
+    3,
+    120
+  ],
+  "plus_n_count": 1158800,
+  "title": "Exact Sawtooth Triangle Sum Law psi(k*a0)+psi(k*a1)+psi(k*a2) in {+n, -n}",
+  "total_unit_triple_evaluations": 2317600
+}

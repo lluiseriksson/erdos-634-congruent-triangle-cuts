@@ -1,0 +1,263 @@
+{
+  "all_verified": true,
+  "certificate_id": "C08",
+  "constructions_count": 18,
+  "distinct_N_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    13,
+    16,
+    17,
+    18,
+    20,
+    25,
+    29,
+    36
+  ],
+  "records": [
+    {
+      "N": 1,
+      "all_tiles_congruent_exact": true,
+      "family": "k_squared_affine_grid",
+      "params": {
+        "k": 1
+      },
+      "sum_twice_tile_areas": 1,
+      "tile_count": 1,
+      "twice_total_area": 1
+    },
+    {
+      "N": 4,
+      "all_tiles_congruent_exact": true,
+      "family": "k_squared_affine_grid",
+      "params": {
+        "k": 2
+      },
+      "sum_twice_tile_areas": 4,
+      "tile_count": 4,
+      "twice_total_area": 4
+    },
+    {
+      "N": 9,
+      "all_tiles_congruent_exact": true,
+      "family": "k_squared_affine_grid",
+      "params": {
+        "k": 3
+      },
+      "sum_twice_tile_areas": 9,
+      "tile_count": 9,
+      "twice_total_area": 9
+    },
+    {
+      "N": 16,
+      "all_tiles_congruent_exact": true,
+      "family": "k_squared_affine_grid",
+      "params": {
+        "k": 4
+      },
+      "sum_twice_tile_areas": 16,
+      "tile_count": 16,
+      "twice_total_area": 16
+    },
+    {
+      "N": 25,
+      "all_tiles_congruent_exact": true,
+      "family": "k_squared_affine_grid",
+      "params": {
+        "k": 5
+      },
+      "sum_twice_tile_areas": 25,
+      "tile_count": 25,
+      "twice_total_area": 25
+    },
+    {
+      "N": 36,
+      "all_tiles_congruent_exact": true,
+      "family": "k_squared_affine_grid",
+      "params": {
+        "k": 6
+      },
+      "sum_twice_tile_areas": 36,
+      "tile_count": 36,
+      "twice_total_area": 36
+    },
+    {
+      "N": 2,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 1,
+        "b": 1
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/2",
+      "tile_count": 2
+    },
+    {
+      "N": 5,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 1,
+        "b": 2
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/5",
+      "tile_count": 5
+    },
+    {
+      "N": 8,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 2,
+        "b": 2
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/8",
+      "tile_count": 8
+    },
+    {
+      "N": 10,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 1,
+        "b": 3
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/10",
+      "tile_count": 10
+    },
+    {
+      "N": 13,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 2,
+        "b": 3
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/13",
+      "tile_count": 13
+    },
+    {
+      "N": 17,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 1,
+        "b": 4
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/17",
+      "tile_count": 17
+    },
+    {
+      "N": 18,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 3,
+        "b": 3
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/18",
+      "tile_count": 18
+    },
+    {
+      "N": 20,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 2,
+        "b": 4
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/20",
+      "tile_count": 20
+    },
+    {
+      "N": 25,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 3,
+        "b": 4
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/25",
+      "tile_count": 25
+    },
+    {
+      "N": 29,
+      "all_tiles_congruent_exact": true,
+      "family": "right_triangle_altitude_sum_of_squares",
+      "params": {
+        "a": 2,
+        "b": 5
+      },
+      "sum_parts_matches_whole": true,
+      "tile_area_fraction_of_whole": "1/29",
+      "tile_count": 29
+    },
+    {
+      "N": 3,
+      "all_tiles_congruent_exact": true,
+      "family": "30_60_90_angle_bisector_Q_sqrt3",
+      "params": {
+        "legs": [
+          "1",
+          "sqrt(3)"
+        ]
+      },
+      "sum_twice_areas_coeff_sqrt3": "1",
+      "tile_count": 3,
+      "tile_sq_lengths_in_Q_sqrt3": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "4/3",
+          "0"
+        ]
+      ]
+    },
+    {
+      "N": 6,
+      "all_tiles_congruent_exact": true,
+      "family": "equilateral_6_tile_Q_sqrt3",
+      "params": {
+        "side": "2"
+      },
+      "tile_count": 6,
+      "tile_sq_lengths_in_Q_sqrt3": [
+        [
+          "1/3",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "4/3",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "title": "Coordinate-Exact Constructible Dissections over Z and Q(sqrt(3))"
+}

@@ -1,0 +1,236 @@
+{
+  "certificate_id": "C14",
+  "records": [
+    {
+      "N": 2,
+      "count": 1,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 1
+        }
+      ]
+    },
+    {
+      "N": 3,
+      "count": 2,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 2
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 0
+        }
+      ]
+    },
+    {
+      "N": 4,
+      "count": 2,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 3
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 1
+        }
+      ]
+    },
+    {
+      "N": 5,
+      "count": 3,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 4
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 2
+        },
+        {
+          "interior_vertices_m": 2,
+          "side_vertices_s": 0
+        }
+      ]
+    },
+    {
+      "N": 6,
+      "count": 3,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 5
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 3
+        },
+        {
+          "interior_vertices_m": 2,
+          "side_vertices_s": 1
+        }
+      ]
+    },
+    {
+      "N": 7,
+      "count": 4,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 6
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 4
+        },
+        {
+          "interior_vertices_m": 2,
+          "side_vertices_s": 2
+        },
+        {
+          "interior_vertices_m": 3,
+          "side_vertices_s": 0
+        }
+      ]
+    },
+    {
+      "N": 8,
+      "count": 4,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 7
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 5
+        },
+        {
+          "interior_vertices_m": 2,
+          "side_vertices_s": 3
+        },
+        {
+          "interior_vertices_m": 3,
+          "side_vertices_s": 1
+        }
+      ]
+    },
+    {
+      "N": 9,
+      "count": 5,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 8
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 6
+        },
+        {
+          "interior_vertices_m": 2,
+          "side_vertices_s": 4
+        },
+        {
+          "interior_vertices_m": 3,
+          "side_vertices_s": 2
+        },
+        {
+          "interior_vertices_m": 4,
+          "side_vertices_s": 0
+        }
+      ]
+    },
+    {
+      "N": 10,
+      "count": 5,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 9
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 7
+        },
+        {
+          "interior_vertices_m": 2,
+          "side_vertices_s": 5
+        },
+        {
+          "interior_vertices_m": 3,
+          "side_vertices_s": 3
+        },
+        {
+          "interior_vertices_m": 4,
+          "side_vertices_s": 1
+        }
+      ]
+    },
+    {
+      "N": 11,
+      "count": 6,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 10
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 8
+        },
+        {
+          "interior_vertices_m": 2,
+          "side_vertices_s": 6
+        },
+        {
+          "interior_vertices_m": 3,
+          "side_vertices_s": 4
+        },
+        {
+          "interior_vertices_m": 4,
+          "side_vertices_s": 2
+        },
+        {
+          "interior_vertices_m": 5,
+          "side_vertices_s": 0
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "count": 6,
+      "euler_pairs": [
+        {
+          "interior_vertices_m": 0,
+          "side_vertices_s": 11
+        },
+        {
+          "interior_vertices_m": 1,
+          "side_vertices_s": 9
+        },
+        {
+          "interior_vertices_m": 2,
+          "side_vertices_s": 7
+        },
+        {
+          "interior_vertices_m": 3,
+          "side_vertices_s": 5
+        },
+        {
+          "interior_vertices_m": 4,
+          "side_vertices_s": 3
+        },
+        {
+          "interior_vertices_m": 5,
+          "side_vertices_s": 1
+        }
+      ]
+    }
+  ],
+  "title": "Euler Vertex-Split Diophantine Pairs 2m + s + 1 = N (2 <= N <= 12)"
+}

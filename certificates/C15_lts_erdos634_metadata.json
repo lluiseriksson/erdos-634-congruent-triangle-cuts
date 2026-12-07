@@ -1,0 +1,10 @@
+{
+  "certificate_id": "C15",
+  "constructive_init_only": true,
+  "lean_module": "Erdos634Dissections",
+  "lts_problem_id": "erdos-634",
+  "lts_target": "theorem main : forall p : Nat, p.Prime -> p % 4 = 3 -> 3 < p -> ~ HasCongruentTriangleCut p",
+  "no_classical_choice": true,
+  "title": "Left-to-Solve Bridge and Lean Artifact Correspondence for Erdos 634",
+  "zero_float_policy": true
+}

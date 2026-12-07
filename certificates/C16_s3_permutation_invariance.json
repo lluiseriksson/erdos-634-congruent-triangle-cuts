@@ -1,0 +1,339 @@
+{
+  "all_s3_invariant": true,
+  "certificate_id": "C16",
+  "probe_count": 33,
+  "probes": [
+    {
+      "invariant_rank": 2,
+      "n": 8,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 10,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 10,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 12,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 12,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        3,
+        8
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 12,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 12,
+      "perms_checked": 6,
+      "triple": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 12,
+      "perms_checked": 6,
+      "triple": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 18,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        3,
+        14
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 18,
+      "perms_checked": 6,
+      "triple": [
+        2,
+        3,
+        13
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 18,
+      "perms_checked": 6,
+      "triple": [
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 24,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        4,
+        19
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 24,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        6,
+        17
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 24,
+      "perms_checked": 6,
+      "triple": [
+        4,
+        7,
+        13
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 24,
+      "perms_checked": 6,
+      "triple": [
+        5,
+        6,
+        13
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 30,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        5,
+        24
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 30,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        10,
+        19
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 30,
+      "perms_checked": 6,
+      "triple": [
+        5,
+        6,
+        19
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 30,
+      "perms_checked": 6,
+      "triple": [
+        5,
+        7,
+        18
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 30,
+      "perms_checked": 6,
+      "triple": [
+        5,
+        12,
+        13
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 30,
+      "perms_checked": 6,
+      "triple": [
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 60,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        10,
+        49
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 60,
+      "perms_checked": 6,
+      "triple": [
+        7,
+        10,
+        43
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 60,
+      "perms_checked": 6,
+      "triple": [
+        10,
+        13,
+        37
+      ]
+    },
+    {
+      "invariant_rank": 2,
+      "n": 60,
+      "perms_checked": 6,
+      "triple": [
+        10,
+        19,
+        31
+      ]
+    },
+    {
+      "invariant_rank": 3,
+      "n": 7,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "invariant_rank": 3,
+      "n": 11,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "invariant_rank": 3,
+      "n": 13,
+      "perms_checked": 6,
+      "triple": [
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "invariant_rank": 3,
+      "n": 17,
+      "perms_checked": 6,
+      "triple": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "invariant_rank": 3,
+      "n": 19,
+      "perms_checked": 6,
+      "triple": [
+        2,
+        6,
+        11
+      ]
+    },
+    {
+      "invariant_rank": 3,
+      "n": 23,
+      "perms_checked": 6,
+      "triple": [
+        3,
+        7,
+        13
+      ]
+    },
+    {
+      "invariant_rank": 3,
+      "n": 29,
+      "perms_checked": 6,
+      "triple": [
+        3,
+        8,
+        18
+      ]
+    },
+    {
+      "invariant_rank": 3,
+      "n": 31,
+      "perms_checked": 6,
+      "triple": [
+        4,
+        9,
+        18
+      ]
+    }
+  ],
+  "title": "S3 Angle-Permutation Rank Invariance Across 25 Degeneracies and 8 Prime Probes",
+  "total_rank_computations": 198
+}

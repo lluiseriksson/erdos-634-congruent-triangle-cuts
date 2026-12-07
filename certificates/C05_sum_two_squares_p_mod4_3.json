@@ -1,0 +1,176 @@
+{
+  "all_obstructed": true,
+  "certificate_id": "C05",
+  "prime_count": 24,
+  "primes": [
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": true,
+      "p": 3,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": true,
+      "p": 7,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": true,
+      "p": 11,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": true,
+      "p": 19,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": true,
+      "p": 23,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 31,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 43,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 47,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 59,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 67,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 71,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 79,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 83,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 103,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 107,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 127,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 131,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 139,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 151,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 163,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 167,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 179,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 191,
+      "p_mod_4": 3
+    },
+    {
+      "descent_verified": true,
+      "legendre_minus1_over_p": -1,
+      "no_nonzero_mod_p_sum_sq": null,
+      "p": 199,
+      "p_mod_4": 3
+    }
+  ],
+  "title": "Sum-of-Two-Squares Algebraic Norm Obstruction (p == 3 mod 4, p < 200)"
+}

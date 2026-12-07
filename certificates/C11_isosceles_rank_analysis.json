@@ -1,0 +1,7 @@
+{
+  "all_rank_le_2": true,
+  "certificate_id": "C11",
+  "rank_le_2_count": 1521,
+  "title": "Isosceles Triple Automatic Rank <= 2 Control Benchmark (3 <= n <= 100)",
+  "total_coprime_isosceles": 1521
+}

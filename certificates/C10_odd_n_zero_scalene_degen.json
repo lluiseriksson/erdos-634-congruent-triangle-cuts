@@ -1,0 +1,8 @@
+{
+  "certificate_id": "C10",
+  "odd_moduli_count": 99,
+  "odd_rank2_degeneracies": 0,
+  "title": "Exhaustive Proof of Zero Scalene Non-Right Degeneracies for Odd n in [3, 199]",
+  "total_odd_scalene_triples": 101716,
+  "zero_degeneracies_for_all_odd_n": true
+}

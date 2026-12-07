@@ -1,0 +1,188 @@
+{
+  "all_exact": true,
+  "cases": [
+    {
+      "exact_identity": true,
+      "m": 2,
+      "n": 7,
+      "tested_points": 6
+    },
+    {
+      "exact_identity": true,
+      "m": 2,
+      "n": 12,
+      "tested_points": 10
+    },
+    {
+      "exact_identity": true,
+      "m": 2,
+      "n": 13,
+      "tested_points": 12
+    },
+    {
+      "exact_identity": true,
+      "m": 2,
+      "n": 18,
+      "tested_points": 16
+    },
+    {
+      "exact_identity": true,
+      "m": 2,
+      "n": 19,
+      "tested_points": 18
+    },
+    {
+      "exact_identity": true,
+      "m": 2,
+      "n": 30,
+      "tested_points": 28
+    },
+    {
+      "exact_identity": true,
+      "m": 3,
+      "n": 7,
+      "tested_points": 6
+    },
+    {
+      "exact_identity": true,
+      "m": 3,
+      "n": 12,
+      "tested_points": 9
+    },
+    {
+      "exact_identity": true,
+      "m": 3,
+      "n": 13,
+      "tested_points": 12
+    },
+    {
+      "exact_identity": true,
+      "m": 3,
+      "n": 18,
+      "tested_points": 15
+    },
+    {
+      "exact_identity": true,
+      "m": 3,
+      "n": 19,
+      "tested_points": 18
+    },
+    {
+      "exact_identity": true,
+      "m": 3,
+      "n": 30,
+      "tested_points": 27
+    },
+    {
+      "exact_identity": true,
+      "m": 5,
+      "n": 7,
+      "tested_points": 6
+    },
+    {
+      "exact_identity": true,
+      "m": 5,
+      "n": 12,
+      "tested_points": 11
+    },
+    {
+      "exact_identity": true,
+      "m": 5,
+      "n": 13,
+      "tested_points": 12
+    },
+    {
+      "exact_identity": true,
+      "m": 5,
+      "n": 18,
+      "tested_points": 17
+    },
+    {
+      "exact_identity": true,
+      "m": 5,
+      "n": 19,
+      "tested_points": 18
+    },
+    {
+      "exact_identity": true,
+      "m": 5,
+      "n": 30,
+      "tested_points": 25
+    },
+    {
+      "exact_identity": true,
+      "m": 7,
+      "n": 7,
+      "tested_points": 0
+    },
+    {
+      "exact_identity": true,
+      "m": 7,
+      "n": 12,
+      "tested_points": 11
+    },
+    {
+      "exact_identity": true,
+      "m": 7,
+      "n": 13,
+      "tested_points": 12
+    },
+    {
+      "exact_identity": true,
+      "m": 7,
+      "n": 18,
+      "tested_points": 17
+    },
+    {
+      "exact_identity": true,
+      "m": 7,
+      "n": 19,
+      "tested_points": 18
+    },
+    {
+      "exact_identity": true,
+      "m": 7,
+      "n": 30,
+      "tested_points": 29
+    },
+    {
+      "exact_identity": true,
+      "m": 11,
+      "n": 7,
+      "tested_points": 6
+    },
+    {
+      "exact_identity": true,
+      "m": 11,
+      "n": 12,
+      "tested_points": 11
+    },
+    {
+      "exact_identity": true,
+      "m": 11,
+      "n": 13,
+      "tested_points": 12
+    },
+    {
+      "exact_identity": true,
+      "m": 11,
+      "n": 18,
+      "tested_points": 17
+    },
+    {
+      "exact_identity": true,
+      "m": 11,
+      "n": 19,
+      "tested_points": 18
+    },
+    {
+      "exact_identity": true,
+      "m": 11,
+      "n": 30,
+      "tested_points": 29
+    }
+  ],
+  "cases_count": 30,
+  "certificate_id": "C04",
+  "title": "Exact Rational Verification of Raabe Sawtooth Distribution Laws"
+}

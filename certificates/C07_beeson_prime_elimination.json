@@ -1,0 +1,164 @@
+{
+  "certificate_id": "C07",
+  "constructible_primes_1mod4": [
+    5,
+    13,
+    17,
+    29,
+    37,
+    41
+  ],
+  "impossible_primes_3mod4": [
+    7,
+    11,
+    19,
+    23,
+    31,
+    43,
+    47
+  ],
+  "prime_count": 13,
+  "records": [
+    {
+      "p": 5,
+      "p_mod_3": 2,
+      "p_mod_4": 1,
+      "right_triangle_legs": [
+        1,
+        2
+      ],
+      "status": "CONSTRUCTIBLE_RIGHT_TRIANGLE_A2_B2",
+      "two_squares_witness": [
+        1,
+        2
+      ]
+    },
+    {
+      "p": 7,
+      "p_mod_3": 1,
+      "p_mod_4": 3,
+      "right_triangle_legs": null,
+      "status": "IMPOSSIBLE_CONGRUENT_CUT",
+      "two_squares_witness": null
+    },
+    {
+      "p": 11,
+      "p_mod_3": 2,
+      "p_mod_4": 3,
+      "right_triangle_legs": null,
+      "status": "IMPOSSIBLE_CONGRUENT_CUT",
+      "two_squares_witness": null
+    },
+    {
+      "p": 13,
+      "p_mod_3": 1,
+      "p_mod_4": 1,
+      "right_triangle_legs": [
+        2,
+        3
+      ],
+      "status": "CONSTRUCTIBLE_RIGHT_TRIANGLE_A2_B2",
+      "two_squares_witness": [
+        2,
+        3
+      ]
+    },
+    {
+      "p": 17,
+      "p_mod_3": 2,
+      "p_mod_4": 1,
+      "right_triangle_legs": [
+        1,
+        4
+      ],
+      "status": "CONSTRUCTIBLE_RIGHT_TRIANGLE_A2_B2",
+      "two_squares_witness": [
+        1,
+        4
+      ]
+    },
+    {
+      "p": 19,
+      "p_mod_3": 1,
+      "p_mod_4": 3,
+      "right_triangle_legs": null,
+      "status": "IMPOSSIBLE_CONGRUENT_CUT",
+      "two_squares_witness": null
+    },
+    {
+      "p": 23,
+      "p_mod_3": 2,
+      "p_mod_4": 3,
+      "right_triangle_legs": null,
+      "status": "IMPOSSIBLE_CONGRUENT_CUT",
+      "two_squares_witness": null
+    },
+    {
+      "p": 29,
+      "p_mod_3": 2,
+      "p_mod_4": 1,
+      "right_triangle_legs": [
+        2,
+        5
+      ],
+      "status": "CONSTRUCTIBLE_RIGHT_TRIANGLE_A2_B2",
+      "two_squares_witness": [
+        2,
+        5
+      ]
+    },
+    {
+      "p": 31,
+      "p_mod_3": 1,
+      "p_mod_4": 3,
+      "right_triangle_legs": null,
+      "status": "IMPOSSIBLE_CONGRUENT_CUT",
+      "two_squares_witness": null
+    },
+    {
+      "p": 37,
+      "p_mod_3": 1,
+      "p_mod_4": 1,
+      "right_triangle_legs": [
+        1,
+        6
+      ],
+      "status": "CONSTRUCTIBLE_RIGHT_TRIANGLE_A2_B2",
+      "two_squares_witness": [
+        1,
+        6
+      ]
+    },
+    {
+      "p": 41,
+      "p_mod_3": 2,
+      "p_mod_4": 1,
+      "right_triangle_legs": [
+        4,
+        5
+      ],
+      "status": "CONSTRUCTIBLE_RIGHT_TRIANGLE_A2_B2",
+      "two_squares_witness": [
+        4,
+        5
+      ]
+    },
+    {
+      "p": 43,
+      "p_mod_3": 1,
+      "p_mod_4": 3,
+      "right_triangle_legs": null,
+      "status": "IMPOSSIBLE_CONGRUENT_CUT",
+      "two_squares_witness": null
+    },
+    {
+      "p": 47,
+      "p_mod_3": 2,
+      "p_mod_4": 3,
+      "right_triangle_legs": null,
+      "status": "IMPOSSIBLE_CONGRUENT_CUT",
+      "two_squares_witness": null
+    }
+  ],
+  "title": "Complete Prime Classification for Congruent Triangle Cuts (5 <= p <= 47)"
+}

@@ -1,0 +1,71 @@
+{
+  "certificate_count": 16,
+  "certificates": {
+    "C01_cyclotomic_sweep_200.json": {
+      "bytes": 22755,
+      "sha256": "56812c18b390d3597679af8b6d495cbe26e96c729c383ea599e2f9cc85b0964b"
+    },
+    "C02_five_smooth_taxonomy.json": {
+      "bytes": 2618,
+      "sha256": "b0531b2032328382556387087138f0e53785f5de374be185feb6ebc023323ef0"
+    },
+    "C03_25_degeneracies_nullvectors.json": {
+      "bytes": 7744,
+      "sha256": "82238d47de993e3d6de15b4da4d6da154428ec208d7f99356ceed16244481dee"
+    },
+    "C04_raabe_distribution_laws.json": {
+      "bytes": 3102,
+      "sha256": "6fdf3e64106aef490470744d37fa4df92ba3cf3c4810e2710eb144822bd937b3"
+    },
+    "C05_sum_two_squares_p_mod4_3.json": {
+      "bytes": 3884,
+      "sha256": "e19260e1fa6971521c82efa3ba2ca504b79f3f71409b9c705cb71160f44d4da6"
+    },
+    "C06_eisenstein_norm_p_mod3_2.json": {
+      "bytes": 5328,
+      "sha256": "6749576a00928f07b0a64f61e05b86ef0514051ed4929879f0deb949f2a9e073"
+    },
+    "C07_beeson_prime_elimination.json": {
+      "bytes": 3055,
+      "sha256": "9351a1941d9fc816c20b11bd6ddc5899a2f52b32a06cb4d9ff9d7723b6ef5c0a"
+    },
+    "C08_constructible_dissections_exact.json": {
+      "bytes": 5529,
+      "sha256": "98f0022b624e00e7a10676f021bd86a93e6f4f1455deb747b0ccc755803c015d"
+    },
+    "C09_psi_triangle_sum_law.json": {
+      "bytes": 281,
+      "sha256": "ea0d655dd40a8538f075dcaaa3bfa3f12b049bc10cb78db4d058e1e12be311e2"
+    },
+    "C10_odd_n_zero_scalene_degen.json": {
+      "bytes": 261,
+      "sha256": "3a378957857085821547fbb13fd2f8371da1213efd68b5a65c633b12c4bdb683"
+    },
+    "C11_isosceles_rank_analysis.json": {
+      "bytes": 202,
+      "sha256": "91784a9ff16a3ee62b6ed4a46b0710bfe5192ab6abc43946e602f6aec4cb9ace"
+    },
+    "C12_hilbert_norm_obstructions.json": {
+      "bytes": 619,
+      "sha256": "aeb85521f3a7399d676e2805f304ae23e9e53575bf7402c5f24bf77ef7972242"
+    },
+    "C13_cyclotomic_chebyshev_degrees.json": {
+      "bytes": 6442,
+      "sha256": "3af0b1bbde03dfde2765bbbfaf006db2aa77b566ccb970a974702ff16f8ce4f2"
+    },
+    "C14_equilateral_vs_right_balance.json": {
+      "bytes": 4568,
+      "sha256": "253b3c4d2ef5455c4026367291fa1a7dbd038f4b51de2554d55df9cf8c202c4a"
+    },
+    "C15_lts_erdos634_metadata.json": {
+      "bytes": 390,
+      "sha256": "5f962ef813dbb95ccc6c3f635d55f204a06c1aa724b83dfceeb324979bf1ec9e"
+    },
+    "C16_s3_permutation_invariance.json": {
+      "bytes": 4839,
+      "sha256": "27f1defd56e925c2fb4500da230db6c4682d17caaea21b2bf978fb0e4a2936f9"
+    }
+  },
+  "project": "erdos-634-congruent-triangle-cuts",
+  "zero_float_exact_q": true
+}
